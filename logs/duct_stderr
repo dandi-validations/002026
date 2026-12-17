@@ -1,0 +1,95 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:55:06,687 [    INFO] Validating 63 files
+2026-12-17 13:55:19,924 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,048 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,060 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,200 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,431 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,527 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:20,583 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:55:22,736 [    INFO] [1/63] sub-GradientHC20240810-09REAL-nac-celeb-ZfPV-#2024-8-10/sub-GradientHC20240810-09REAL-nac-celeb-ZfPV-#2024-8-10_ses-20240810T150600_behavior.nwb: 2 issues
+2026-12-17 13:55:22,736 [    INFO] [2/63] sub-GradientHC-20240814-04-nac-DMSO-zfpv-#2024-8-14/sub-GradientHC-20240814-04-nac-DMSO-zfpv-#2024-8-14_ses-20240814T122000_behavior.nwb: 2 issues
+2026-12-17 13:55:22,812 [    INFO] [3/63] sub-GradientHC-20240815-06-nac-ZfPV-DMSO-#2024-8-15/sub-GradientHC-20240815-06-nac-ZfPV-DMSO-#2024-8-15_ses-20240815T123000_behavior.nwb: 2 issues
+2026-12-17 13:55:22,822 [    INFO] [4/63] sub-GradientHC-20240815-04-nac-ZfPV-DMSO-#2024-8-15/sub-GradientHC-20240815-04-nac-ZfPV-DMSO-#2024-8-15_ses-20240815T111300_behavior.nwb: 2 issues
+2026-12-17 13:55:22,891 [    INFO] [5/63] sub-GradientHC20240810-07-nac-celeb-ZfPV-#2024-8-10/sub-GradientHC20240810-07-nac-celeb-ZfPV-#2024-8-10_ses-20240810T135300_behavior.nwb: 2 issues
+2026-12-17 13:55:22,922 [    INFO] [6/63] sub-GradientHC-20240815-02-nac-ctrl-DMSO-#2024-8-15/sub-GradientHC-20240815-02-nac-ctrl-DMSO-#2024-8-15_ses-20240815T100500_behavior.nwb: 2 issues
+2026-12-17 13:55:22,943 [    INFO] [7/63] sub-GradientHC-20240813-05-nac-ZfPV-DMSO-#2024-8-13/sub-GradientHC-20240813-05-nac-ZfPV-DMSO-#2024-8-13_ses-20240813T121100_behavior.nwb: 2 issues
+2026-12-17 13:55:22,999 [    INFO] [8/63] sub-GradientHC-20240812-05-nac-ZfPV-DMSO-#2024-8-12/sub-GradientHC-20240812-05-nac-ZfPV-DMSO-#2024-8-12_ses-20240812T120900_behavior.nwb: 2 issues
+2026-12-17 13:55:28,027 [    INFO] [9/63] sub-GradientHC-20240814-01REAL-nac-ctrl-DMSO-#2024-8-14/sub-GradientHC-20240814-01REAL-nac-ctrl-DMSO-#2024-8-14_ses-20240814T103400_behavior.nwb: 2 issues
+2026-12-17 13:55:28,322 [    INFO] [10/63] sub-GradientHC-20240811-06-nac-ZfPV-DMSO-#2024-8-11/sub-GradientHC-20240811-06-nac-ZfPV-DMSO-#2024-8-11_ses-20240811T122600_behavior.nwb: 2 issues
+2026-12-17 13:55:28,440 [    INFO] [11/63] sub-GradientHC20240810-02-nac-ctrl-DMSO-#2024-8-10/sub-GradientHC20240810-02-nac-ctrl-DMSO-#2024-8-10_ses-20240810T104600_behavior.nwb: 2 issues
+2026-12-17 13:55:29,134 [    INFO] [12/63] sub-GradientHC-20240809-01-nac-ctrl-DMSO-#2024-8-9/sub-GradientHC-20240809-01-nac-ctrl-DMSO-#2024-8-9_ses-20240809T093800_behavior.nwb: 2 issues
+2026-12-17 13:55:29,140 [    INFO] [13/63] sub-GradientHC-20240814-06-nac-DMSO-zfpv-#2024-8-14/sub-GradientHC-20240814-06-nac-DMSO-zfpv-#2024-8-14_ses-20240814T132900_behavior.nwb: 2 issues
+2026-12-17 13:55:29,212 [    INFO] [14/63] sub-GradientHC-20240812-03-nac-ctrl-DMSO-#2024-8-12/sub-GradientHC-20240812-03-nac-ctrl-DMSO-#2024-8-12_ses-20240812T105800_behavior.nwb: 2 issues
+2026-12-17 13:55:29,281 [    INFO] [15/63] sub-GradientHC-20240815-03-nac-ctrl-DMSO-#2024-8-15/sub-GradientHC-20240815-03-nac-ctrl-DMSO-#2024-8-15_ses-20240815T103800_behavior.nwb: 2 issues
+2026-12-17 13:55:29,465 [    INFO] [16/63] sub-GradientHC-20240814-02-nac-ctrl-DMSO-#2024-8-14/sub-GradientHC-20240814-02-nac-ctrl-DMSO-#2024-8-14_ses-20240814T110700_behavior.nwb: 2 issues
+2026-12-17 13:55:33,175 [    INFO] [17/63] sub-GradientHC-20240814-09-nac-DMSO-zfpv-celeb-#2024-8-14/sub-GradientHC-20240814-09-nac-DMSO-zfpv-celeb-#2024-8-14_ses-20240814T150700_behavior.nwb: 2 issues
+2026-12-17 13:55:33,579 [    INFO] [18/63] sub-GradientHC-20240815-07-nac-ZfPV-DMSO-cele-#2024-8-15/sub-GradientHC-20240815-07-nac-ZfPV-DMSO-cele-#2024-8-15_ses-20240815T130500_behavior.nwb: 2 issues
+2026-12-17 13:55:33,674 [    INFO] [19/63] sub-GradientHC-20240815-05-nac-ZfPV-DMSO-#2024-8-15/sub-GradientHC-20240815-05-nac-ZfPV-DMSO-#2024-8-15_ses-20240815T115500_behavior.nwb: 2 issues
+2026-12-17 13:55:34,122 [    INFO] [20/63] sub-GradientHC-20240811-03-nac-ctrl-DMSO-#2024-8-11/sub-GradientHC-20240811-03-nac-ctrl-DMSO-#2024-8-11_ses-20240811T103400_behavior.nwb: 2 issues
+2026-12-17 13:55:34,494 [    INFO] [21/63] sub-GradientHC-20240814-08-nac-DMSO-zfpv-celeb-#2024-8-14/sub-GradientHC-20240814-08-nac-DMSO-zfpv-celeb-#2024-8-14_ses-20240814T143400_behavior.nwb: 2 issues
+2026-12-17 13:55:34,621 [    INFO] [22/63] sub-GradientHC-20240813-09-nac-ZfPV-DMSO-cele-#2024-8-13/sub-GradientHC-20240813-09-nac-ZfPV-DMSO-cele-#2024-8-13_ses-20240813T143800_behavior.nwb: 2 issues
+2026-12-17 13:55:34,859 [    INFO] [23/63] sub-GradientHC-20240812-01-nac-ctrl-DMSO-#2024-8-12/sub-GradientHC-20240812-01-nac-ctrl-DMSO-#2024-8-12_ses-20240812T093800_behavior.nwb: 2 issues
+2026-12-17 13:55:35,399 [    INFO] [24/63] sub-GradientHC20240810-06-nac-DMSO-ZfPV-#2024-8-10/sub-GradientHC20240810-06-nac-DMSO-ZfPV-#2024-8-10_ses-20240810T131500_behavior.nwb: 2 issues
+2026-12-17 13:55:38,566 [    INFO] [25/63] sub-GradientHC-20240812-07-nac-ZfPV-DMSO-celeb-#2024-8-12/sub-GradientHC-20240812-07-nac-ZfPV-DMSO-celeb-#2024-8-12_ses-20240812T132000_behavior.nwb: 2 issues
+2026-12-17 13:55:38,968 [    INFO] [26/63] sub-GradientHC-20240813-01REAL-nac-ctrl-DMSO-#2024-8-13/sub-GradientHC-20240813-01REAL-nac-ctrl-DMSO-#2024-8-13_ses-20240813T094000_behavior.nwb: 2 issues
+2026-12-17 13:55:38,980 [    INFO] [27/63] sub-GradientHC-20240812-02-nac-ctrl-DMSO-#2024-8-12/sub-GradientHC-20240812-02-nac-ctrl-DMSO-#2024-8-12_ses-20240812T102000_behavior.nwb: 2 issues
+2026-12-17 13:55:39,430 [    INFO] [28/63] sub-GradientHC20240810-04-nac-DMSO-ZfPV-#2024-8-10/sub-GradientHC20240810-04-nac-DMSO-ZfPV-#2024-8-10_ses-20240810T115900_behavior.nwb: 2 issues
+2026-12-17 13:55:39,967 [    INFO] [29/63] sub-GradientHC-20240811-04REAL-nac-ZfPV-DMSO-#2024-8-11/sub-GradientHC-20240811-04REAL-nac-ZfPV-DMSO-#2024-8-11_ses-20240811T111700_behavior.nwb: 2 issues
+2026-12-17 13:55:40,214 [    INFO] [30/63] sub-GradientHC-20240813-08REAL-nac-ZfPV-DMSO-cele-#2024-8-13/sub-GradientHC-20240813-08REAL-nac-ZfPV-DMSO-cele-#2024-8-13_ses-20240813T135600_behavior.nwb: 2 issues
+2026-12-17 13:55:40,620 [    INFO] [31/63] sub-GradientHC-20240812-04-nac-ZfPV-DMSO-#2024-8-12/sub-GradientHC-20240812-04-nac-ZfPV-DMSO-#2024-8-12_ses-20240812T113300_behavior.nwb: 2 issues
+2026-12-17 13:55:40,624 [    INFO] [32/63] sub-GradientHC-20240812-08-nac-ZfPV-DMSO-celeb-#2024-8-12/sub-GradientHC-20240812-08-nac-ZfPV-DMSO-celeb-#2024-8-12_ses-20240812T135500_behavior.nwb: 2 issues
+2026-12-17 13:55:43,806 [    INFO] [33/63] sub-GradientHC-20240815-09-nac-ZfPV-DMSO-cele-#2024-8-15/sub-GradientHC-20240815-09-nac-ZfPV-DMSO-cele-#2024-8-15_ses-20240815T141100_behavior.nwb: 2 issues
+2026-12-17 13:55:44,120 [    INFO] [34/63] sub-GradientHC20240810-03-nac-ctrl-DMSO-#2024-8-10/sub-GradientHC20240810-03-nac-ctrl-DMSO-#2024-8-10_ses-20240810T112000_behavior.nwb: 2 issues
+2026-12-17 13:55:44,144 [    INFO] [35/63] sub-GradientHC-20240813-07-nac-ZfPV-DMSO-cele-#2024-8-13/sub-GradientHC-20240813-07-nac-ZfPV-DMSO-cele-#2024-8-13_ses-20240813T131700_behavior.nwb: 2 issues
+2026-12-17 13:55:44,581 [    INFO] [36/63] sub-GradientHC20240810-08-nac-celeb-ZfPV-#2024-8-10/sub-GradientHC20240810-08-nac-celeb-ZfPV-#2024-8-10_ses-20240810T142900_behavior.nwb: 2 issues
+2026-12-17 13:55:45,328 [    INFO] [37/63] sub-GradientHC-20240809-04REAL-nac-DMSO-ZfPV-#2024-8-9/sub-GradientHC-20240809-04REAL-nac-DMSO-ZfPV-#2024-8-9_ses-20240809T123300_behavior.nwb: 2 issues
+2026-12-17 13:55:45,657 [    INFO] [38/63] sub-GradientHC-20240812-06-nac-ZfPV-DMSO-#2024-8-12/sub-GradientHC-20240812-06-nac-ZfPV-DMSO-#2024-8-12_ses-20240812T124500_behavior.nwb: 2 issues
+2026-12-17 13:55:45,956 [    INFO] [39/63] sub-GradientHC-20240814-05-nac-DMSO-zfpv-#2024-8-14/sub-GradientHC-20240814-05-nac-DMSO-zfpv-#2024-8-14_ses-20240814T125500_behavior.nwb: 2 issues
+2026-12-17 13:55:46,065 [    INFO] [40/63] sub-GradientHC-20240809-03REALL-nac-ctrl-DMSO-#2024-8-9/sub-GradientHC-20240809-03REALL-nac-ctrl-DMSO-#2024-8-9_ses-20240809T114000_behavior.nwb: 2 issues
+2026-12-17 13:55:49,086 [    INFO] [41/63] sub-GradientHC20240810-01-nac-ctrl-DMSO-#2024-8-10/sub-GradientHC20240810-01-nac-ctrl-DMSO-#2024-8-10_ses-20240810T101200_behavior.nwb: 2 issues
+2026-12-17 13:55:49,405 [    INFO] [42/63] sub-GradientHC-20240814-07-nac-DMSO-zfpv-celeb-#2024-8-14/sub-GradientHC-20240814-07-nac-DMSO-zfpv-celeb-#2024-8-14_ses-20240814T140200_behavior.nwb: 2 issues
+2026-12-17 13:55:49,514 [    INFO] [43/63] sub-GradientHC-20240811-08-nac-ZfPV-DMSO-cele-#2024-8-11/sub-GradientHC-20240811-08-nac-ZfPV-DMSO-cele-#2024-8-11_ses-20240811T133700_behavior.nwb: 2 issues
+2026-12-17 13:55:49,890 [    INFO] [44/63] sub-GradientHC-20240809-09-nac-DMSO-ZfPV-cele-#2024-8-9/sub-GradientHC-20240809-09-nac-DMSO-ZfPV-cele-#2024-8-9_ses-20240809T155800_behavior.nwb: 2 issues
+2026-12-17 13:55:50,341 [    INFO] [45/63] sub-GradientHC-20240811-07-nac-ZfPV-DMSO-cele-#2024-8-11/sub-GradientHC-20240811-07-nac-ZfPV-DMSO-cele-#2024-8-11_ses-20240811T130300_behavior.nwb: 2 issues
+2026-12-17 13:55:50,820 [    INFO] [46/63] sub-GradientHC-20240809-06-nac-DMSO-ZfPV-#2024-8-9/sub-GradientHC-20240809-06-nac-DMSO-ZfPV-#2024-8-9_ses-20240809T134900_behavior.nwb: 2 issues
+2026-12-17 13:55:51,099 [    INFO] [47/63] sub-GradientHC-20240815-01-nac-ctrl-DMSO-#2024-8-15/sub-GradientHC-20240815-01-nac-ctrl-DMSO-#2024-8-15_ses-20240815T092400_behavior.nwb: 2 issues
+2026-12-17 13:55:51,786 [    INFO] [48/63] sub-GradientHC-20240811-09-nac-ZfPV-DMSO-cele--#2024-8-11/sub-GradientHC-20240811-09-nac-ZfPV-DMSO-cele--#2024-8-11_ses-20240811T141400_behavior.nwb: 2 issues
+2026-12-17 13:55:54,361 [    INFO] [49/63] sub-GradientHC-20240809-05-nac-DMSO-ZfPV-#2024-8-9/sub-GradientHC-20240809-05-nac-DMSO-ZfPV-#2024-8-9_ses-20240809T130800_behavior.nwb: 2 issues
+2026-12-17 13:55:54,401 [    INFO] [50/63] sub-GradientHC-20240809-07-nac-DMSO-ZfPV-cele-#2024-8-9/sub-GradientHC-20240809-07-nac-DMSO-ZfPV-cele-#2024-8-9_ses-20240809T143800_behavior.nwb: 2 issues
+2026-12-17 13:55:54,698 [    INFO] [51/63] sub-GradientHC-20240811-02-nac-ctrl-DMSO-#2024-8-11/sub-GradientHC-20240811-02-nac-ctrl-DMSO-#2024-8-11_ses-20240811T100000_behavior.nwb: 2 issues
+2026-12-17 13:55:55,431 [    INFO] [52/63] sub-GradientHC-20240813-06-nac-ZfPV-DMSO-#2024-8-13/sub-GradientHC-20240813-06-nac-ZfPV-DMSO-#2024-8-13_ses-20240813T124400_behavior.nwb: 2 issues
+2026-12-17 13:55:55,649 [    INFO] [53/63] sub-GradientHC-20240813-02REAL-nac-ctrl-DMSO-#2024-8-13/sub-GradientHC-20240813-02REAL-nac-ctrl-DMSO-#2024-8-13_ses-20240813T102300_behavior.nwb: 2 issues
+2026-12-17 13:55:55,657 [    INFO] [54/63] sub-GradientHC-20240811-01REAL-nac-ctrl-DMSO-#2024-8-11/sub-GradientHC-20240811-01REAL-nac-ctrl-DMSO-#2024-8-11_ses-20240811T091900_behavior.nwb: 2 issues
+2026-12-17 13:55:55,952 [    INFO] [55/63] sub-GradientHC-20240813-04-nac-ZfPV-DMSO-#2024-8-13/sub-GradientHC-20240813-04-nac-ZfPV-DMSO-#2024-8-13_ses-20240813T112900_behavior.nwb: 2 issues
+2026-12-17 13:55:57,283 [    INFO] [56/63] sub-GradientHC-20240814-03-nac-ctrl-DMSO-#2024-8-14/sub-GradientHC-20240814-03-nac-ctrl-DMSO-#2024-8-14_ses-20240814T114300_behavior.nwb: 2 issues
+2026-12-17 13:55:59,667 [    INFO] [57/63] sub-GradientHC-20240813-03-nac-ctrl-DMSO-#2024-8-13/sub-GradientHC-20240813-03-nac-ctrl-DMSO-#2024-8-13_ses-20240813T105700_behavior.nwb: 2 issues
+2026-12-17 13:55:59,753 [    INFO] [58/63] sub-GradientHC-20240812-09REAL-nac-ZfPV-DMSO-celeb-#2024-8-12/sub-GradientHC-20240812-09REAL-nac-ZfPV-DMSO-celeb-#2024-8-12_ses-20240812T145700_behavior.nwb: 2 issues
+2026-12-17 13:56:00,021 [    INFO] [59/63] sub-GradientHC-20240811-05-nac-ZfPV-DMSO-#2024-8-11/sub-GradientHC-20240811-05-nac-ZfPV-DMSO-#2024-8-11_ses-20240811T115300_behavior.nwb: 2 issues
+2026-12-17 13:56:00,892 [    INFO] [60/63] sub-GradientHC-20240815-08-nac-ZfPV-DMSO-cele-#2024-8-15/sub-GradientHC-20240815-08-nac-ZfPV-DMSO-cele-#2024-8-15_ses-20240815T133700_behavior.nwb: 2 issues
+2026-12-17 13:56:00,912 [    INFO] [61/63] sub-GradientHC-20240809-08-nac-DMSO-ZfPV-cele-#2024-8-9/sub-GradientHC-20240809-08-nac-DMSO-ZfPV-cele-#2024-8-9_ses-20240809T152300_behavior.nwb: 2 issues
+2026-12-17 13:56:01,009 [    INFO] [62/63] sub-GradientHC-20240809-02-nac-ctrl-DMSO-#2024-8-9/sub-GradientHC-20240809-02-nac-ctrl-DMSO-#2024-8-9_ses-20240809T102100_behavior.nwb: 2 issues
+2026-12-17 13:56:01,170 [    INFO] [63/63] sub-GradientHC20240810-05-nac-DMSO-ZfPV-#2024-8-10/sub-GradientHC20240810-05-nac-DMSO-ZfPV-#2024-8-10_ses-20240810T123600_behavior.nwb: 2 issues
+2026-12-17 13:56:02,580 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 189
+By severity:
+  WARNING: 126
+  INFO: 63
+By validator:
+  nwbinspector: 126
+  dandi: 63
+By standard:
+  N/A: 126
+  DANDI-LAYOUT: 63
+2026-12-17 13:56:02,580 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.55.04Z-4080.log
+2026-12-17 13:56:03,483 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.56.03Z-19413.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
